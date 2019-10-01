@@ -2,18 +2,18 @@ Coming soon!!!
 
 <table class="tg">
   <tr>
-    <th class="tg-yw4l"><b>Animals</b></th>
-    <th class="tg-yw4l"><b>Sports</b></th>
-    <th class="tg-yw4l"><b>Fruits</b></th>
+    <th class="tg-yw4l"><b>Release Iteration</b></th>
+    <th class="tg-yw4l"><b>Golden Master Date</b></th>
+    <th class="tg-yw4l"><b>Version</b></th>
   </tr>
   <tr>
-    <td class="tg-yw4l">Cat</td>
-    <td class="tg-yw4l">Soccer</td>
-    <td class="tg-yw4l">Apple</td>
+    <td class="tg-yw4l">20.1 (Dec 30-Jan 10)</td>
+    <td class="tg-yw4l">Jan-24</td>
+    <td class="tg-yw4l">0.5.0/td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
-    <td class="tg-yw4l">Basketball</td>
-    <td class="tg-yw4l">Orange</td>
+    <td class="tg-yw4l">20.3 (Jan 27-Feb 7)</td>
+    <td class="tg-yw4l">Feb-21</td>
+    <td class="tg-yw4l">0.6.0</td>
   </tr>
 </table>
