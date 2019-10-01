@@ -1,4 +1,4 @@
-Coming soon!!!
+Kabanero Golden Master Schedule
 
 <table class="tg">
   <tr>
