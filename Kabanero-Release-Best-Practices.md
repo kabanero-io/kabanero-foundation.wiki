@@ -1,4 +1,6 @@
-Projects that are included in Kabanero should attempt to adhere as close as possible to the following release practices.  Once the following practices are read and understood, you should create a wiki page in your GitHub repository entitled "Release Process", based off of the [Kabanero Release Process Template](https://github.com/kabanero-io/kabanero-foundation/wiki/Kabanero-Release-Process-Template).
+Projects that are included in Kabanero should attempt to adhere as close as possible to the following release practices.
+
+**Once the following practices are read and understood, you should create a wiki page in your GitHub repository entitled "Release Process", based off of the [Kabanero Release Process Template](https://github.com/kabanero-io/kabanero-foundation/wiki/Kabanero-Release-Process-Template).**
 
 ### Kabanero Iterations
 
@@ -14,7 +16,7 @@ A "release" in GitHub is created by choosing a version number (see below) and pu
 
 ### Release Versioning
 
-Release versions should adhere to semantic versioning (https://semver.org/) and are generally of the form <MAJOR>.<MINOR>.<PATCH>[-OPTIONAL].  For Kabanero feeder projects, it is recommended to do the following:
+Release versions should adhere to semantic versioning (https://semver.org/) and are generally of the form [MAJOR].[MINOR].[PATCH][-OPTIONAL].  For Kabanero feeder projects, it is recommended to do the following:
 
 * Do not prefix the release version with the letter "v".
 
