@@ -9,7 +9,7 @@ Coming soon!!!
   <tr>
     <td class="tg-yw4l">20.1 (Dec 30-Jan 10)</td>
     <td class="tg-yw4l">Jan-24</td>
-    <td class="tg-yw4l">0.5.0/td>
+    <td class="tg-yw4l">0.5.0</td>
   </tr>
   <tr>
     <td class="tg-yw4l">20.3 (Jan 27-Feb 7)</td>
