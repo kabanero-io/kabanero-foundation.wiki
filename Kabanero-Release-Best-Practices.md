@@ -1,8 +1,10 @@
-Projects that are included in Kabanero should attempt to adhere as close as possible to the following release practices.  Once the following practices are read and understood, you should create a wiki page in your GitHub repository entitled "Release Process", based off of the following template: <need link>
+Projects that are included in Kabanero should attempt to adhere as close as possible to the following release practices.  Once the following practices are read and understood, you should create a wiki page in your GitHub repository entitled "Release Process", based off of the [Kabanero Release Process Template](https://github.com/kabanero-io/kabanero-foundation/wiki/Kabanero-Release-Process-Template).
 
 ### Kabanero Iterations
 
-Kabanero is developed in 2 week iterations.  Kabanero Foundation will cut a formal release every 4 weeks, at the end of even-numbered iterations, and this will be considered a "Kabanero Release".
+Kabanero is developed in 2 week iterations, as shown in the [Kabanero Iteration Schedule](https://github.com/kabanero-io/kabanero-foundation/wiki/Kabanero-Iteration-Schedule).
+
+Kabanero Foundation will cut a formal release every 4 weeks, at the end of even-numbered iterations, and this will be considered a "Kabanero Release".
 
 It is recommended that Kabanero feeder projects cut releases every 4 weeks, but at the end of the odd-numbered iterations, to allow an additional iteration for Kabanero Foundation to update to new releases of dependencies.
 
