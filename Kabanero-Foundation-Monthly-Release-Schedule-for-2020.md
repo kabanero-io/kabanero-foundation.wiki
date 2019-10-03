@@ -87,7 +87,7 @@ Schedule delivery dates for 2020 are listed below
   </tr>
   <tr>
     <td class="tg-yw4l">20.23 (Nov 2- Nov 13)</td>
-    <td class="tg-yw4l">Nov-3</td>
+    <td class="tg-yw4l">Nov-13</td>
     <td class="tg-yw4l">0.16.0rc1</td>
     <td class="tg-yw4l">Nov-27</td>
     <td class="tg-yw4l">0.16.0</td>
