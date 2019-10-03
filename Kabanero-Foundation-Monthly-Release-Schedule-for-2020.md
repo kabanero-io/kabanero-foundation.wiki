@@ -1,4 +1,4 @@
-Kabanero Golden Master Schedule for 2020
+Schedule delivery dates for 2020 are listed below
 
 <table class="tg">
   <tr>
