@@ -50,12 +50,5 @@ Kabanero Golden Master Schedule for 2020
     <td class="tg-yw4l">Jun-12</td>
     <td class="tg-yw4l">0.10.0</td>
   </tr>
-  <tr>
-    <td class="tg-yw4l">20.13 (Jun 15-Jun 26)</td>
-    <td class="tg-yw4l">Jun-26</td>
-    <td class="tg-yw4l">0.11.0rc1</td>
-    <td class="tg-yw4l">Jul-10</td>
-    <td class="tg-yw4l">0.11.0</td>
-  </tr>
-
+ 
 </table>
