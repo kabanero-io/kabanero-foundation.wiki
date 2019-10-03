@@ -22,4 +22,11 @@ Kabanero Golden Master Schedule for 2020
     <td class="tg-yw4l">Feb-21</td>
     <td class="tg-yw4l">0.6.0</td>
   </tr>
+  <tr>
+    <td class="tg-yw4l">20.5 (Feb 24-Mar 6)</td>
+    <td class="tg-yw4l">Mar-6</td>
+    <td class="tg-yw4l">0.6.0rc1</td>
+    <td class="tg-yw4l">Mar-20</td>
+    <td class="tg-yw4l">0.6.0</td>
+  </tr>
 </table>
