@@ -10,7 +10,7 @@ Kabanero Golden Master Schedule for 2020
   </tr>
   <tr>
     <td class="tg-yw4l">20.1 (Dec 30-Jan 10)</td>
-    <td class="tg-yw4l">Jan-10</td>
+    <th class="tg-yw4l">Jan-10</td>
     <td center";class="tg-yw4l">0.5.0rc1</td>
     <td center";class="tg-yw4l">Jan-24</td>
     <td center";class="tg-yw4l">0.5.0</td>
