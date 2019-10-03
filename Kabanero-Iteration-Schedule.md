@@ -3,16 +3,22 @@ Kabanero Golden Master Schedule for 2020
 <table class="tg">
   <tr>
     <th class="tg-yw4l"><b>Release Iteration</b></th>
+    <th class="tg-yw4l"><b>Golden Master Candidate Date</b></th>
+    <th class="tg-yw4l"><b>Version</b></th>
     <th class="tg-yw4l"><b>Golden Master Date</b></th>
     <th class="tg-yw4l"><b>Version</b></th>
   </tr>
   <tr>
     <td class="tg-yw4l">20.1 (Dec 30-Jan 10)</td>
+    <td class="tg-yw4l">Jan-10</td>
+    <td class="tg-yw4l">0.5.0rc1</td>
     <td class="tg-yw4l">Jan-24</td>
     <td class="tg-yw4l">0.5.0</td>
   </tr>
   <tr>
     <td class="tg-yw4l">20.3 (Jan 27-Feb 7)</td>
+    <td class="tg-yw4l">Feb-7</td>
+    <td class="tg-yw4l">0.6.0rc1</td>
     <td class="tg-yw4l">Feb-21</td>
     <td class="tg-yw4l">0.6.0</td>
   </tr>
