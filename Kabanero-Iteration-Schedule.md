@@ -1,6 +1,4 @@
-<p dir="ltr"><strong sandbox="allow-same-origin allow-scripts allow-popups">List of Liberty Iterations for 2020</strong></p>
-
-<p dir="ltr"><strong sandbox="allow-same-origin allow-scripts allow-popups">GM Date is in Blue colour, eGA date will follow after the GM date by one to two weeks.&nbsp;</strong></p>
+<p dir="ltr"><strong sandbox="allow-same-origin allow-scripts allow-popups">List of Kabanero Iterations for 2020</strong></p>
 
 <p dir="ltr">20.1 &nbsp; (Dec 30&nbsp;- <strong>Jan 10</strong>)<br sandbox="allow-same-origin allow-scripts allow-popups" />
 20.2 &nbsp; (Jan 13&nbsp;- Jan 24)<br sandbox="allow-same-origin allow-scripts allow-popups" />
