@@ -1,6 +1,4 @@
-<p dir="ltr"><strong sandbox="allow-same-origin allow-scripts allow-popups">List of Kabanero Iterations for 2020</strong></p>
-
-Schedule delivery dates for 2020 are listed below
+<p dir="ltr"><strong sandbox="allow-same-origin allow-scripts allow-popups">Kabanero Iterations for 2020</strong></p>
 
 <table class="tg">
   <tr>
