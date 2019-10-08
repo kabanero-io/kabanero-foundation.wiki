@@ -12,7 +12,7 @@
 20.8 &nbsp; (Apr 6&nbsp;&nbsp; - Apr 17)<br sandbox="allow-same-origin allow-scripts allow-popups" />
 20.9 &nbsp; (Apr 20 - <strong>May 1</strong>)<br sandbox="allow-same-origin allow-scripts allow-popups" />
 20.10 (May 4&nbsp; - May 15)<br sandbox="allow-same-origin allow-scripts allow-popups" />
-20.11 (<u>May 18</u>- <strong>May 29</strong>) &nbsp;*CAN Victoria day on May 18<br sandbox="allow-same-origin allow-scripts allow-popups" />
+20.11 (May 18>- <strong>May 29</strong>)<br sandbox="allow-same-origin allow-scripts allow-popups" />
 20.12 (Jun 1&nbsp;&nbsp; - Jun 12)<br sandbox="allow-same-origin allow-scripts allow-popups" />
 20.13 (Jun 15 - <strong>Jun&nbsp;26</strong>)<br sandbox="allow-same-origin allow-scripts allow-popups" />
 20.14 (Jun 29 - Jul 10)<br sandbox="allow-same-origin allow-scripts allow-popups" />
@@ -20,7 +20,7 @@
 20.16 (Jul 27&nbsp; - Aug 7)<br sandbox="allow-same-origin allow-scripts allow-popups" />
 20.17 (Aug 10- <strong>Aug 21</strong>)<br sandbox="allow-same-origin allow-scripts allow-popups" />
 20.18 (Aug 24- Sep 4)<br sandbox="allow-same-origin allow-scripts allow-popups" />
-20.19 (Sep 7&nbsp; -&nbsp;<strong>Sep&nbsp;18</strong>)&nbsp; *Can and US Holiday on Sept 7<br sandbox="allow-same-origin allow-scripts allow-popups" />
+20.19 (Sep 7&nbsp; -&nbsp;<strong>Sep&nbsp;18</strong>)&nbsp;<br sandbox="allow-same-origin allow-scripts allow-popups" />
 20.20 (Sep 21- Oct 2)<br sandbox="allow-same-origin allow-scripts allow-popups" />
 20.21 (Oct 5- <strong>Oct 16</strong>)<br sandbox="allow-same-origin allow-scripts allow-popups" />
 20.22 (Oct 19- Oct 30)<br sandbox="allow-same-origin allow-scripts allow-popups" />
