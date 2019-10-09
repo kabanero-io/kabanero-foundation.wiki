@@ -26,7 +26,7 @@ Release versions should adhere to semantic versioning (https://semver.org/) and 
 
 * Use patch version "0" when creating a regularly scheduled release.  At some point, it may be necessary to patch a scheduled release with bug fixes.  When that happens, we can create a branch based on the release we are patching, patch that branch, and then create an unscheduled release from that branch that increments the patch version.
 
-* For a regularly schedule release, create a "release candidate" first, using the optional suffix "-rc1", e.g. 0.2.0-rc1.
+* For a regularly schedule release, create a "release candidate" first, using the optional suffix "-rc.1", e.g. 0.2.0-rc.1.
 
 * Each Kabanero feeder project needs to define validation criteria that must pass in order for a release candidate to become a formal release.
     * Validation critera should be determined separately for each team, consulting with the release architect as necessary.
@@ -35,11 +35,11 @@ Release versions should adhere to semantic versioning (https://semver.org/) and 
         * System Test comes into play for Kabanero Foundation only, not for individual projects.
     * Ideally, release candidate validation should be done by an automated set of Functional Acceptance Tests launched from the build.  This is not realistic at first, so it is understood that initial release candidate validation will be done manually.  This validation criteria should be documented in the project's RELEASE.md (see below for a template).
 
-* If a release candidate fails validation, additional fixes should be merged and a new unscheduled release should be created that increments the release candidate version, e.g. 0.2.0-rc2, 0.2.0-rc3, etc...
+* If a release candidate fails validation, additional fixes should be merged and a new unscheduled release should be created that increments the release candidate version, e.g. 0.2.0-rc.2, 0.2.0-rc.3, etc...
 
-* When a release candidate passes validation, a new tag should be pushed that removes the release candidate qualifier, e.g. if 0.2.0-rc3 passes validation, a 0.2.0 tag should be pushed at the same commit.
+* When a release candidate passes validation, a new tag should be pushed that removes the release candidate qualifier, e.g. if 0.2.0-rc.3 passes validation, a 0.2.0 tag should be pushed at the same commit.
 
-* Unscheduled pre-releases can be created at any time.  They should use the major, minor, and patch versions of the next scheduled release, but with an "-alpha" qualifier that contains an incrementing alpha version.  For example, if the next scheduled release is 0.3.0 and this is the first unscheduled release you are creating prior to 0.3.0, you would name it 0.3.0-alpha1 (followed by 0.3.0-alpha2 for the next one, etc...).
+* Unscheduled pre-releases can be created at any time.  They should use the major, minor, and patch versions of the next scheduled release, but with an "-alpha" qualifier that contains an incrementing alpha version.  For example, if the next scheduled release is 0.3.0 and this is the first unscheduled release you are creating prior to 0.3.0, you would name it 0.3.0-alpha.1 (followed by 0.3.0-alpha.2 for the next one, etc...).
 
 ### Building a Release
 
