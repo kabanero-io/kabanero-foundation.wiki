@@ -8,7 +8,7 @@ This project follows the [Kabanero Release Best Practices](https://github.com/ka
 
 1. Determine the version of the new release.  Typically, this is the same as the version of the last scheduled release but with the minor version number increased, e.g. if the last scheduled release was 0.2.0, the next one is 0.3.0.  This version will be referred to as [version] in subsequent steps.
 
-1. Push a "[version]-rc1" tag to the repository.  This will initiate a Travis build of the source code at this commit.
+1. Push a "[version]-rc.1" tag to the repository.  This will initiate a Travis build of the source code at this commit.
 
 1. Run release candidate validation against the resulting build.
 
