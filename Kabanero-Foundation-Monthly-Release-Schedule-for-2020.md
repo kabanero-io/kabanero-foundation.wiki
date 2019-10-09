@@ -4,9 +4,9 @@ Schedule delivery dates for 2020 are listed below
   <tr>
     <th class="tg-yw4l"><b>Release Iteration Number and Duration</b></th>
     <th class="tg-yw4l"><b>Release Candidate Date</b></th>
-    <th class="tg-yw4l"><b>Version</b></th>
+    <th class="tg-yw4l"><b>Release Candidate Version</b></th>
     <th class="tg-yw4l"><b>Release Date</b></th>
-    <th class="tg-yw4l"><b>Version</b></th>
+    <th class="tg-yw4l"><b>Release Version</b></th>
   </tr>
   <tr>
     <td class="tg-yw4l">20.1 (Dec 30-Jan 10)</td>
