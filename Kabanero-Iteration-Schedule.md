@@ -1,3 +1,36 @@
+<p dir="ltr"><strong sandbox="allow-same-origin allow-scripts allow-popups">Kabanero Iterations for 2019</strong></p>
+
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><b>Iteration Number</b></th>
+    <th class="tg-yw4l"><b>Iteration Duration</b></th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">19.22</td>
+    <td class="tg-yw4l">(Oct 21&nbsp;- Nov 1)</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">19.23</td>
+    <td class="tg-yw4l">(Nov 4&nbsp;- Nov 15)</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">19.24</td>
+    <td class="tg-yw4l">(Nov 18&nbsp;- Nov 29)</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">19.25</td>
+    <td class="tg-yw4l">(Dec 2&nbsp;- Dec 13)</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">19.26</td>
+    <td class="tg-yw4l">(Dec 16&nbsp;- Dec 27)</td>
+  </tr>
+
+</table>
+
+<br>
+<br>
+
 <p dir="ltr"><strong sandbox="allow-same-origin allow-scripts allow-popups">Kabanero Iterations for 2020</strong></p>
 
 <table class="tg">
